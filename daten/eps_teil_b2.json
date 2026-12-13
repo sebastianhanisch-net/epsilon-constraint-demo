@@ -1,0 +1,1021 @@
+{
+ "zeilen": [
+  {
+   "R": 100,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 0,
+   "n": 20
+  },
+  {
+   "R": 100,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 1,
+   "n": 20
+  },
+  {
+   "R": 100,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 2,
+   "n": 20
+  },
+  {
+   "R": 100,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 3,
+   "n": 20
+  },
+  {
+   "R": 100,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 4,
+   "n": 20
+  },
+  {
+   "R": 100,
+   "fam": "neg",
+   "form": "einfach",
+   "instanzen": [
+    {
+     "F": 39,
+     "aufrufe": 41,
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "F": 49,
+     "aufrufe": 51,
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "F": 12,
+     "aufrufe": 14,
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "F": 43,
+     "aufrufe": 47,
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "F": 31,
+     "aufrufe": 32,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "F": 27,
+     "aufrufe": 29,
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "CP-SAT",
+   "n": 20
+  },
+  {
+   "R": 100,
+   "fam": "neg",
+   "form": "lex",
+   "instanzen": [
+    {
+     "F": 39,
+     "aufrufe": 79,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "F": 49,
+     "aufrufe": 99,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "F": 12,
+     "aufrufe": 25,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "F": 43,
+     "aufrufe": 87,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "F": 31,
+     "aufrufe": 63,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "F": 27,
+     "aufrufe": 55,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "CP-SAT",
+   "n": 20
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 0,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "instanzen": [
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 1,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 2,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "instanzen": [
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 3,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "instanzen": [
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 1,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 4,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "form": "einfach",
+   "instanzen": [
+    {
+     "F": 11,
+     "aufrufe": 14,
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "F": 14,
+     "aufrufe": 19,
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "F": 9,
+     "aufrufe": 10,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "F": 12,
+     "aufrufe": 15,
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "F": 8,
+     "aufrufe": 11,
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "F": 8,
+     "aufrufe": 11,
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "CP-SAT",
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "unc",
+   "form": "lex",
+   "instanzen": [
+    {
+     "F": 11,
+     "aufrufe": 23,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "F": 14,
+     "aufrufe": 29,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "F": 9,
+     "aufrufe": 19,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "F": 12,
+     "aufrufe": 25,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "F": 8,
+     "aufrufe": 17,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "F": 8,
+     "aufrufe": 17,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "CP-SAT",
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 6,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 5,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 6,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 5,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 0,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 10,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 7,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 6,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 1,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 8,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 6,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 2,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 9,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 6,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 6,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 3,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "instanzen": [
+    {
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 8,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 2,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 5,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "ausserhalb": 5,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "HiGHS",
+   "loeser_seed": 4,
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "form": "einfach",
+   "instanzen": [
+    {
+     "F": 22,
+     "aufrufe": 27,
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "F": 13,
+     "aufrufe": 18,
+     "ausserhalb": 4,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "F": 26,
+     "aufrufe": 32,
+     "ausserhalb": 5,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "F": 21,
+     "aufrufe": 27,
+     "ausserhalb": 5,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "F": 16,
+     "aufrufe": 24,
+     "ausserhalb": 7,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "F": 29,
+     "aufrufe": 33,
+     "ausserhalb": 3,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "CP-SAT",
+   "n": 30
+  },
+  {
+   "R": 10,
+   "fam": "neg",
+   "form": "lex",
+   "instanzen": [
+    {
+     "F": 22,
+     "aufrufe": 45,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 0,
+     "strikt": 0
+    },
+    {
+     "F": 13,
+     "aufrufe": 27,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 1,
+     "strikt": 0
+    },
+    {
+     "F": 26,
+     "aufrufe": 53,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 2,
+     "strikt": 0
+    },
+    {
+     "F": 21,
+     "aufrufe": 43,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 3,
+     "strikt": 0
+    },
+    {
+     "F": 16,
+     "aufrufe": 33,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 4,
+     "strikt": 0
+    },
+    {
+     "F": 29,
+     "aufrufe": 59,
+     "ausserhalb": 0,
+     "fehlend": 0,
+     "seed": 5,
+     "strikt": 0
+    }
+   ],
+   "loeser": "CP-SAT",
+   "n": 30
+  }
+ ]
+}
